@@ -1,0 +1,12 @@
+{
+  "name": "pi-browser-automation",
+  "version": "1.0.0",
+  "description": "Browser automation extension for pi - provides headless browser tools via Playwright",
+  "main": "src/index.ts",
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
